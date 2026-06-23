@@ -19,6 +19,9 @@
 | **客户端体验** | 配置复杂，小白看晕 | 一键登录，傻瓜式连接 |
 | **客服支持** | 工单无人回复 | 24小时在线技术客服 |
 
+### 🌐 Notion网络与隐私指南
+* **Notion网络专题**：https://app.notion.com/p/Network-Privacy-Guide-3881c3669eb8805daa15d470462636b5
+
 ### 🌐 官方通道（请复制到浏览器打开）
 
 * **官方主站**：https://www.wenrugou.net
